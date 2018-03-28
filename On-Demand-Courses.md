@@ -1,1 +1,0 @@
-https://skillmeup.com/course/bypath/architecting-azure-solutions-70-535
